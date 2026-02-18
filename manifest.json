@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Reply Timer",
+    "version": "1.0.2",
+    "action": { "default_popup": "popup.html" },
+    "background": { "service_worker": "background.js" },
+    "permissions": ["alarms", "notifications", "storage", "offscreen"],
+    "icons": { "128": "icon.png" },
+    "web_accessible_resources": [
+      {
+        "resources": ["beep.mp3"],
+        "matches": ["<all_urls>"]
+      }
+    ]
+  }
+  
